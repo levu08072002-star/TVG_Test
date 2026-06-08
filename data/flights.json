@@ -1,0 +1,50 @@
+﻿[
+  {
+    "id": "VN-215",
+    "airline": "Vietnam Airlines",
+    "flightNo": "VN215",
+    "from": "HAN",
+    "to": "SGN",
+    "departure": "08:30",
+    "arrival": "10:45",
+    "fare": 1850000,
+    "status": "on_time",
+    "image": "assets/flight-vna.png"
+  },
+  {
+    "id": "VJ-411",
+    "airline": "Vietjet Air",
+    "flightNo": "VJ411",
+    "from": "HAN",
+    "to": "DAD",
+    "departure": "11:10",
+    "arrival": "12:35",
+    "fare": 1190000,
+    "status": "delayed",
+    "image": "assets/flight-vietjet.png"
+  },
+  {
+    "id": "QH-162",
+    "airline": "Bamboo Airways",
+    "flightNo": "QH162",
+    "from": "SGN",
+    "to": "PQC",
+    "departure": "14:20",
+    "arrival": "15:25",
+    "fare": 1350000,
+    "status": "on_time",
+    "image": "assets/flight-bamboo.png"
+  },
+  {
+    "id": "VN-720",
+    "airline": "Vietnam Airlines",
+    "flightNo": "VN720",
+    "from": "DAD",
+    "to": "HAN",
+    "departure": "19:00",
+    "arrival": "20:20",
+    "fare": 1680000,
+    "status": "soldout",
+    "image": "assets/flight-vna-2.png"
+  }
+]
