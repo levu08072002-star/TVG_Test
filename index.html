@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">TVG Flight</a>
+    <nav class="main-nav">
+      <a href="#services">Services</a>
+      <a href="#deals">Deals</a>
+      <a href="#support">Support</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#consult">Consult</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">
+            <span class="desktop-title">Find flights fast and simple</span>
+            <span class="mobile-title">Fast booking clear price</span>
+          </h1>
+          <p>Search, filter data, and submit a consultation request.</p>
+          <a class="hero-button" href="#flights">View now</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container search-panel">
+      <div class="search-summary">
+        <div class="summary-item">
+          <span>Keyword</span>
+          <strong>Name or destination</strong>
+        </div>
+        <div class="summary-item">
+          <span>Date</span>
+          <strong>July 2026</strong>
+        </div>
+        <div class="summary-item">
+          <span>Guests</span>
+          <strong>2 people</strong>
+        </div>
+      </div>
+      <button class="primary-button" type="button" id="quickSearchButton">Search</button>
+    </section>
+
+    <section class="container flights-section" id="flights">
+      <div class="section-heading">
+        <h2 id="flights-title">Flight Highlights</h2>
+        <p>Render JSON data, search/filter, and responsive cards.</p>
+      </div>
+
+      <form class="filters" id="flightFilters">
+        <label>
+          <span>Search</span>
+          <input id="searchInput" type="search" placeholder="Airline, from, to" autocomplete="off" />
+        </label>
+        <label>
+          <span>Airline</span>
+          <select id="airlineFilter">
+            <option value="all">All</option>
+          </select>
+        </label>
+        <label>
+          <span>Status</span>
+          <select id="statusFilter">
+            <option value="all">All</option>
+            <option value="on_time">On time</option>
+            <option value="delayed">Delayed</option>
+            <option value="soldout">Sold out</option>
+          </select>
+        </label>
+      </form>
+
+      <div class="flight-grid" id="flightList"></div>
+      <p class="empty-state" id="emptyState" hidden>No flights match your search.</p>
+    </section>
+
+    <section class="consult-section" id="consult">
+      <div class="container consult-layout">
+        <div class="consult-copy">
+          <h2 id="consult-title">Request a consultation</h2>
+          <p>Leave your details and the TVG Flight team will contact you about the route you care about.</p>
+        </div>
+
+        <form class="consult-form" id="consultForm" novalidate>
+          <label>
+              <span>Full name</span>
+            <input id="fullName" name="fullName" type="text" autocomplete="name" required />
+            <small class="error-message"></small>
+          </label>
+          <label>
+              <span>Phone number</span>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="11" required />
+            <small class="error-message"></small>
+          </label>
+          <label>
+              <span>Interested flight</span>
+              <select id="interestedFlight" name="interestedFlight" required>
+                <option value="">Choose a flight</option>
+            </select>
+            <small class="error-message"></small>
+          </label>
+          <label>
+              <span>Note</span>
+            <textarea id="note" name="note" rows="4" required></textarea>
+            <small class="error-message"></small>
+          </label>
+          <button class="primary-button" type="submit">Send request</button>
+          <p class="success-message" id="successMessage" hidden>Request submitted successfully.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
